@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniGPT HF</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <div class="brand">🤗</div>
+      <div>
+        <h1>MiniGPT</h1>
+        <p>Asistente educativo potenciado por Hugging Face</p>
+
+        <label class="modelSelector" for="modelSelect">
+          <span>🤖 Elige tu modelo</span>
+          <select id="modelSelect">
+            <option value="facebook/opt-125m">OPT 125M (recomendado)</option>
+            <option value="EleutherAI/gpt-neo-125M">GPT-Neo 125M</option>
+            <option value="bigscience/bloom-1b1">BLOOM 1B1</option>
+          </select>
+        </label>
+      </div>
+      <button id="clearBtn">🗑️ Limpiar chat</button>
+    </section>
+
+    <section class="chat">
+      <div id="messages" class="messages"></div>
+
+      <form id="chatForm" class="composer">
+        <textarea id="prompt" placeholder="Escribe tu pregunta..." rows="2"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
